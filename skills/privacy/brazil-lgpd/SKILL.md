@@ -8,7 +8,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: mukul975
-  version: "1.0"
+  version: "1.1"
   domain: privacy
   subdomain: global-privacy-regulations
   tags: "lgpd, brazil-data-protection, anpd, lawful-bases, international-transfers"
@@ -45,7 +45,7 @@ The LGPD provides ten distinct legal bases for processing personal data, exceedi
 
 **Implementation at Zenith Global Enterprises**:
 - Employee payroll records retained for 5 years per CTN Art. 173
-- Employment records retained for the duration of the employment relationship plus 5 years per CLT Art. 11
+- Employment records needed to answer labour claims retained for 2 years after termination, covering the last 5 years of the relationship. Note: Constitution Art. 7, XXIX and CLT Art. 11 set a limitation period, not a retention mandate; retention for this purpose rests on the regular exercise of rights (Art. 7, VI) and should be limited to what is needed to defend those claims
 - Anti-money laundering records retained for 5 years from the last transaction per Lei 9.613/1998, Art. 10
 
 ### 3. Execution of Public Policies by the Public Administration (Art. 7, III)
@@ -125,20 +125,21 @@ Processing of sensitive data requires one of eight specific bases under Art. 11:
 2. Compliance with a legal obligation (without consent)
 3. Shared processing by the public administration for public policy execution
 4. Research bodies (with anonymisation where possible)
-5. Exercise of rights in judicial/administrative/arbitration proceedings
+5. Regular exercise of rights, including in contracts and in judicial, administrative and arbitration proceedings (Art. 11, II, d)
 6. Protection of life or physical safety
 7. Health protection in medical procedures
 8. Fraud prevention and security of the data subject in identification processes
 
-**Key distinction from GDPR**: The LGPD does not include legitimate interest or contract performance as bases for sensitive data processing.
+**Key distinction from GDPR**: Art. 11 does not include legitimate interest or credit protection as bases for sensitive data processing. Contract performance is not a standalone basis for sensitive data, but Art. 11, II, d allows processing for the regular exercise of rights, including in contracts.
 
 ## Data Protection Officer (Encarregado) Requirements
 
 ### Appointment (Art. 41)
 
-The controller must appoint a Data Protection Officer (Encarregado pelo Tratamento de Dados Pessoais). ANPD Resolution CD/ANPD No. 2/2022 (amended by Resolution CD/ANPD No. 18/2024) provides that:
-- Small-scale processing agents (agentes de tratamento de pequeno porte) may appoint a simplified contact channel instead of a formal DPO
-- The DPO's identity and contact information must be publicly disclosed, preferably on the controller's website
+The controller must appoint a Data Protection Officer (Encarregado pelo Tratamento de Dados Pessoais). Two separate ANPD resolutions apply:
+- Resolution CD/ANPD No. 2/2022 regulates small-scale processing agents (agentes de tratamento de pequeno porte). Under its Art. 11, they are not required to appoint an encarregado, but must provide a communication channel for data subjects. The exemption does not apply to agents excluded from the regulation's flexibilities under its Art. 3 (for example, those carrying out high-risk processing)
+- Resolution CD/ANPD No. 18/2024 regulates the role and activities of the encarregado
+- The encarregado's identity and contact information must be publicly disclosed, preferably on the controller's website (Art. 41, §1)
 - The ANPD may establish additional rules regarding the DPO's qualifications
 
 ### DPO Functions (Art. 41, §2)
@@ -165,7 +166,7 @@ The controller must appoint a Data Protection Officer (Encarregado pelo Tratamen
 
 | Right | LGPD Article | Response Deadline | Implementation |
 |-------|-------------|-------------------|----------------|
-| Confirmation of processing | Art. 18, I | Simplified format: immediately or within 15 days; complete format: within 15 days | Automated lookup in data inventory system |
+| Confirmation of processing | Art. 18, I | Simplified format: immediately (Art. 19, I); clear and complete declaration: within 15 days from the request (Art. 19, II) | Automated lookup in data inventory system |
 | Access to data | Art. 18, II | Within 15 days | Data export via privacy portal in machine-readable format |
 | Correction of incomplete, inaccurate, or out-of-date data | Art. 18, III | Reasonable period | Self-service correction in customer portal; employee corrections through HR system |
 | Anonymisation, blocking, or deletion of unnecessary or excessive data | Art. 18, IV | Reasonable period | Automated deletion workflows; manual review for complex cases |
@@ -179,7 +180,7 @@ The controller must appoint a Data Protection Officer (Encarregado pelo Tratamen
 
 The data subject has the right to request review of decisions made solely on the basis of automated processing, including profiling, that affect their interests. The controller must provide clear and adequate information regarding the criteria and procedures used for automated decision-making, subject to commercial and industrial secrecy.
 
-**ANPD Resolution CD/ANPD No. 2/2022** clarified that small-scale processing agents may provide simplified explanations, but all controllers must enable human review upon request.
+Art. 20 does not require the review to be carried out by a natural person: §3 of Art. 20 was vetoed. Offering human review remains a recommended good practice, particularly for decisions with significant effects on the data subject.
 
 **Zenith Global Enterprises implementation**:
 - Automated credit scoring decisions are flagged for human review upon data subject request
@@ -192,15 +193,18 @@ The LGPD permits international transfer of personal data only under the followin
 
 | Mechanism | LGPD Article | Status |
 |-----------|-------------|--------|
-| Countries or international organisations with adequate level of protection | Art. 33, I | ANPD has not yet published adequacy decisions as of March 2026 |
-| Standard contractual clauses approved by ANPD | Art. 33, II(b) | ANPD Resolution CD/ANPD No. 19/2024 adopted standard contractual clauses effective from August 2025 |
+| Countries or international organisations with adequate level of protection | Art. 33, I | Resolution CD/ANPD No. 32/2026 (26 January 2026) recognised the European Union as providing an adequate level of protection |
+| Standard contractual clauses approved by ANPD | Art. 33, II(b) | Resolution CD/ANPD No. 19/2024 (August 2024) adopted standard contractual clauses; controllers had until August 2025 to incorporate them into existing contracts |
 | Global corporate rules (binding corporate rules) | Art. 33, II(c) | ANPD has published draft guidance; formal BCR approval mechanism pending |
-| Specific consent for the transfer | Art. 33, VIII | Valid only if the data subject is informed specifically about the international nature of the transfer |
-| Compliance with legal or regulatory obligation | Art. 33, IV | Applicable for cross-border regulatory reporting |
-| Contract performance or preliminary procedures (at data subject's request) | Art. 33, V | For transfers necessary to execute a contract with the data subject |
-| Exercise of rights in judicial/administrative/arbitration proceedings | Art. 33, VI | For litigation support transfers |
-| Protection of life or physical safety | Art. 33, VII | Emergency transfers |
-| International judicial cooperation | Art. 33, III | For mutual legal assistance |
+| International legal cooperation between public intelligence, investigation and prosecution bodies | Art. 33, III | For mutual legal assistance |
+| Protection of life or physical safety of the data subject or a third party | Art. 33, IV | Emergency transfers |
+| Authorisation by the ANPD | Art. 33, V | Case-by-case authorisation |
+| Commitment under an international cooperation agreement | Art. 33, VI | Transfers resulting from international agreements |
+| Execution of public policy or legal attribution of public service | Art. 33, VII | Public sector |
+| Specific and highlighted consent for the transfer | Art. 33, VIII | Valid only with prior information about the international nature of the transfer, clearly distinguished from other purposes |
+| Compliance with legal or regulatory obligation | Art. 33, IX (with Art. 7, II) | Applicable for cross-border regulatory reporting |
+| Contract performance or preliminary procedures (at data subject's request) | Art. 33, IX (with Art. 7, V) | For transfers necessary to execute a contract with the data subject |
+| Regular exercise of rights in judicial, administrative or arbitration proceedings | Art. 33, IX (with Art. 7, VI) | For litigation support transfers |
 
 ### Zenith Global Enterprises International Transfer Framework
 
